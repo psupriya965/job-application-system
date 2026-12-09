@@ -1,0 +1,19 @@
+:root{--bg:#f5f3ee;--ink:#1d2433;--muted:#6b7280;--card:#fff;--accent:#0f766e;--line:#e5e1d8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;background:var(--ink);color:#fff}
+h1{margin:0;font-size:22px}main{max-width:1100px;margin:24px auto;padding:0 20px}
+button{background:var(--accent);color:#fff;border:0;padding:10px 16px;border-radius:8px;cursor:pointer;font-weight:600}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}button.danger{background:#b91c1c}
+button.sm{padding:6px 10px;font-size:13px;margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}.stat b{display:block;font-size:24px}
+.stat span{color:var(--muted);font-size:12px;text-transform:uppercase}
+.toolbar{display:flex;gap:10px;margin-bottom:12px}.toolbar input{flex:1}
+input,select,textarea{padding:9px;border:1px solid var(--line);border-radius:8px;font:inherit;width:100%}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{background:#efece5;font-size:13px}
+.badge{padding:3px 9px;border-radius:99px;font-size:12px;font-weight:600;background:#e0f2f1;color:var(--accent)}
+.badge.REJECTED{background:#fee2e2;color:#b91c1c}.badge.HIRED{background:#dcfce7;color:#15803d}.badge.INTERVIEW{background:#fef3c7;color:#b45309}
+dialog{border:0;border-radius:12px;width:min(480px,92vw);padding:24px}dialog::backdrop{background:#0006}
+form label{display:block;margin-bottom:10px;font-size:13px;color:var(--muted)}.actions{display:flex;justify-content:flex-end;gap:8px}
+small{color:var(--muted)}
